@@ -12,6 +12,7 @@ I started in petroleum engineering and earned an M.Sc. with a thesis on applying
 - **Harness engineering and agent evaluation.** I design the runtime that orchestrates tool calls, tracks execution state, and records traces. I use checkpoints for longer tasks, plan for failures and retries, and add human approval where actions have consequences. I evaluate both tool use and the final task outcome with representative cases. [Long-running agent harnesses](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) · [Agent evaluations](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
 - **Context engineering and RAG.** I manage system instructions, conversation history, retrieved evidence, and tool outputs within a context budget. For longer sessions, I use selective retrieval and summaries to preserve the information needed for the next step. I’ve built a citation-based knowledge assistant over more than 100 technical and contract documents and fine-tuned an open LLM on drilling and well-integrity questions using LoRA. [Anthropic’s context engineering guide](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
 - **LLM selection.** I compare models on representative tasks using output quality, tool-call reliability, latency, context needs, and cost per completed task. I choose where a faster model is sufficient and where a stronger reasoning model is worth the trade-off. [Claude Academy’s Choosing the Right Model lesson](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
+- **Local LLM deployment and inference.** I’ve deployed large language models locally and currently run inference services using vLLM. [vLLM](https://docs.vllm.ai/)
 - **AI-assisted software development.** I use AI tools for research, prototyping, implementation, and test design. I give them explicit requirements and acceptance criteria, then review changes and verify results through tests or direct checks. [Anthropic’s AI Fluency Framework](https://www-cdn.anthropic.com/334975cdec18f744b4fa511dc8518bd8d119d29d.pdf)
 
 ## Conversational AI and multimodal applications
@@ -38,7 +39,7 @@ I started in petroleum engineering and earned an M.Sc. with a thesis on applying
 ## Tools I use
 
 - **Modeling and evaluation** — Python, PyTorch, scikit-learn, pandas, NumPy, OpenCV
-- **LLM engineering** — Hugging Face Transformers, LoRA and PEFT, LangChain, LangGraph, FAISS
+- **LLM engineering** — vLLM, Hugging Face Transformers, LoRA and PEFT, LangChain, LangGraph, FAISS
 - **Applications and data** — FastAPI, SQL, Docker, React, Power BI
 
 ## Research, teaching, and recognition
