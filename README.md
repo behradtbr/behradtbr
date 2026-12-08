@@ -1,14 +1,27 @@
-# Hi, I’m Behrad Tabrizipour
+# Behrad Tabrizipour · Applied AI Engineer
 
-**Applied AI Engineer | LLMs & Agentic AI | Industrial Machine Learning**
+**Custom AI Agents · LLM Engineering · Conversational AI · Industrial Machine Learning**
 
-I build AI systems for people who work with technical documents, operational data, and engineering decisions. At DrillAI, I work on language models that answer questions from engineering standards, tool-using agents for well planning, and predictive models that help engineers interpret drilling data.
+I build custom AI agents and applications, from RAG chatbots and voice agents to agentic video generation workflows. At DrillAI, I work on language models that answer questions from engineering standards, tool-using agents for well planning, and predictive models that help engineers interpret drilling data.
 
 I started in petroleum engineering and earned an M.Sc. with a thesis on applying deep learning to fractured-rock characterization. That background still shapes how I approach AI projects. I spend time understanding how the data was collected, evaluating where a model falls short, and making its outputs useful to the people who rely on them.
 
-## What I work on
+## Custom AI agents and LLM engineering
 
-- **LLMs, RAG, and agentic systems.** I’ve built a citation-based knowledge assistant over more than 100 technical and contract documents, fine-tuned an open LLM on drilling and well-integrity questions using LoRA, and designed multi-agent workflows for well planning and risk assessment.
+- **Agent architecture and tool calling.** I design custom agent loops, structured tool interfaces, and API integrations. I choose between a predefined workflow, a single tool-using agent, and multi-agent orchestration based on how much the task needs to adapt. I give tools clear schemas, validate inputs, and make errors actionable. [Anthropic’s guide to tool design](https://www.anthropic.com/research/writing-tools-for-agents)
+- **Harness engineering and agent evaluation.** I design the runtime that orchestrates tool calls, tracks execution state, and records traces. I use checkpoints for longer tasks, plan for failures and retries, and add human approval where actions have consequences. I evaluate both tool use and the final task outcome with representative cases. [Long-running agent harnesses](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) · [Agent evaluations](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
+- **Context engineering and RAG.** I manage system instructions, conversation history, retrieved evidence, and tool outputs within a context budget. For longer sessions, I use selective retrieval and summaries to preserve the information needed for the next step. I’ve built a citation-based knowledge assistant over more than 100 technical and contract documents and fine-tuned an open LLM on drilling and well-integrity questions using LoRA. [Anthropic’s context engineering guide](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+- **LLM selection.** I compare models on representative tasks using output quality, tool-call reliability, latency, context needs, and cost per completed task. I choose where a faster model is sufficient and where a stronger reasoning model is worth the trade-off. [Claude Academy’s Choosing the Right Model lesson](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
+- **AI-assisted software development.** I use AI tools for research, prototyping, implementation, and test design. I give them explicit requirements and acceptance criteria, then review changes and verify results through tests or direct checks. [Anthropic’s AI Fluency Framework](https://www-cdn.anthropic.com/334975cdec18f744b4fa511dc8518bd8d119d29d.pdf)
+
+## Conversational AI and multimodal applications
+
+- **Chatbots and voice agents.** I build conversational applications from the ground up. My projects include support chatbots with source-backed answers, persistent transcripts and human handoff, as well as a voice receptionist with call handling, consent capture and booking workflows.
+- **Agentic video generation.** I’ve helped build video-generation applications from scratch, combining agent-driven workflows with generative video tools and an application interface.
+- **Language model development from scratch.** I can implement and train GPT-style language models, including tokenization, training-data preparation, decoder-only Transformer architecture, training and evaluation, and text generation. I’m currently building a GPT-style implementation as a hands-on example.
+
+## Industrial AI and computer vision
+
 - **Industrial machine learning.** I’ve developed models for predicting drilling rate, selecting drill bits, and identifying intervals with elevated stuck-pipe risk. My work spans feature engineering from sensor streams, comparing recurrent and tree-based models, and integrating predictions into tools for engineers.
 - **Computer vision and document intelligence.** I’ve worked with OCR and vision-language models to extract structured fields from identity and insurance documents. In my research, I benchmarked U-Net against watershed and multi-Otsu methods for segmenting fractures in micro-CT images.
 - **Data pipelines and applications.** I’ve turned daily drilling reports into structured datasets and Power BI dashboards. I also build Python APIs and browser interfaces for workflows where people need to inspect, edit, and approve AI outputs.
@@ -17,6 +30,7 @@ I started in petroleum engineering and earned an M.Sc. with a thesis on applying
 
 - **Clearwork** applies explicit cleaning rules to spreadsheet data and records what changed in an audit report. [Code](https://github.com/behradtbr/clearwork-data-cleaner) · [Demo](https://behradtbr.github.io/clearwork-data-cleaner/)
 - **SaaS Support Chat Agent** answers from a reviewed knowledge base, shows its sources, and hands conversations to staff with the transcript intact. [Code](https://github.com/behradtbr/saas-support-chat-agent) · [Demo](https://behradtbr.github.io/saas-support-chat-agent/)
+- **Reception** is a Twilio voice receptionist that captures booking requests, sends booking links with caller consent, and updates booking status from Calendly callbacks. [Code](https://github.com/behradtbr/ai-phone-receptionist) · [Demo](https://behradtbr.github.io/ai-phone-receptionist/)
 - **ERP Entry Desk** turns supported text inputs into validated, editable records and lets users review them before saving to a sandbox. [Code](https://github.com/behradtbr/erp-entry-assistant) · [Demo](https://behradtbr.github.io/erp-entry-assistant/)
 - **Fieldnotes Writing Studio** generates editable Persian and English drafts from supplied references using local Qwen inference. The public demo includes three long-form articles on AI. [Code](https://github.com/behradtbr/ai-education-writing-studio) · [Demo](https://behradtbr.github.io/ai-education-writing-studio/)
 - **Multiphase Image Segmentation** contains the research code for comparing deep learning and conventional methods on fractured-media micro-CT images. [Code](https://github.com/behradtbr/Image-Segmentation_Interpore)
