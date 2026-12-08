@@ -38,9 +38,9 @@ I started in petroleum engineering and earned an M.Sc. with a thesis on applying
 
 ## Tools I use
 
-- **Modeling and evaluation** — Python, PyTorch, scikit-learn, pandas, NumPy, OpenCV
-- **LLM engineering** — vLLM, Hugging Face Transformers, LoRA and PEFT, LangChain, LangGraph, FAISS
-- **Applications and data** — FastAPI, SQL, Docker, React, Power BI
+- **Modeling and evaluation** : Python, PyTorch, scikit-learn, pandas, NumPy, OpenCV
+- **LLM engineering** : vLLM, Hugging Face Transformers, LoRA and PEFT, LangChain, LangGraph, FAISS
+- **Applications and data** : FastAPI, SQL, Docker, React, Power BI
 
 ## Research, teaching, and recognition
 
